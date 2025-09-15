@@ -17,3 +17,6 @@ let razdvoji = imeIprezime.split(" ");
 console.log(razdvoji);
 let rezultat = razdvoji[0] + "-" + razdvoji[1];
 console.log(rezultat);
+
+//jednostavniji nacin zadatka Ime-Prezime
+console.log(imeIprezime.replace(" ", "-"));
